@@ -1,0 +1,46 @@
+# ===== Betriebssystem =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== Editoren / IDEs =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ===== Node / Build-Tools (falls später ergänzt) =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.cache/
+dist/
+build/
+.parcel-cache/
+
+# ===== Umgebungs- & Geheimdateien =====
+.env
+.env.*
+*.local
+
+# ===== Logs & temporäre Dateien =====
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ===== Claude Code / Tooling (Laufzeitdaten) =====
+.claude/sessions/
+.claude/cache/
